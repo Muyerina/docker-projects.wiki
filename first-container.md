@@ -14,7 +14,7 @@ For this example we need the following things:
 
 ### Overview
 The following schema shows all the steps that we follow in this example.
-
+![docker workflow](https://github.com/Muyerina/wiki_resources/blob/main/docker-projects/first-container/workflow.jpg)
 
 
 ### Steps
