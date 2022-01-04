@@ -61,3 +61,7 @@ The sentence for running the image in a Docker container is the following:
     docker container run -d --name web -p 8000:8080 marialonso/docker-projects:first-ctr
 
 Now we can check the application running in a browser.
+
+![app running](https://github.com/Muyerina/wiki_resources/blob/main/docker-projects/first-container/app_running.jpg)
+
+Wanna check the *Play With Docker* log? You can see it [here](https://github.com/Muyerina/wiki_resources/blob/main/docker-projects/first-container/PlayWithDocker.log).
