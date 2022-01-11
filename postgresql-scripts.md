@@ -43,3 +43,4 @@ Execute both scripts:
      docker exec -it postgres-demo psql -d conference_app -f insert_data.sql -U postgres
 
 Once you execute the scripts you have the tables and the data you need.
+![database diagram](https://github.com/Muyerina/wiki_resources/blob/main/docker-projects/postgresql-scripts/conference_app_diagram.png)
