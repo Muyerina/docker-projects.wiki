@@ -24,6 +24,14 @@ Create the database:
 
      postgres=# create database conference_app;
 
+Some postgress usefull commands:
+
+| Command     | Description |
+| ----------- | ----------- |
+| \l or \list | List all databases present in the current database server|
+| \c or \connect DBNAME | Connect to database named DBNAME|
+|\dt or \dtables| List all database tables
+ 
 > for exiting the postgres command line console we have to write **\q** command
 
 Execute both scripts:
@@ -33,3 +41,5 @@ Execute both scripts:
 
      docker cp insert_data.sql postgres-demo:/insert_data.sql
      docker exec -it postgres-demo psql -d conference_app -f insert_data.sql -U postgres
+
+Once you execute the scripts you have the tables and the data you need.
